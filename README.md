@@ -1,25 +1,26 @@
-# Hello, I'm CHANGEME
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# Hello, I'm Paul.
+<a href="https://www.linkedin.com/in/paul-moraru/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-[Brief Introduction - Remove this afterwards]
-
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+I’m a **Cybersecurity Engineer** focused on IT/OT security, threat modeling, and risk-based vulnerability management. I’m passionate about critical thinking & systems design, and I build practical automation in Python and PowerShell.
 
 ## Objective
-[Provide Objective - Remove this afterwards]]
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+I’m working toward becoming a **Cybersecurity Specialist**, focusing on **digital forensics** and **malware analysis**. My goal is to rapidly triage and contain **incidents**, extract actionable **threat intelligence**, and strengthen **proactive defenses**.
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| System Monitoring Widget          | <a href="https://github.com/morarupaul1988/sysmon_widget">sysmon_widget</a>|
-| placeholder | <a href="https://google.com">placeholder</a>|
+| Skill / Tool / Technology | Associated Project |
+|---|---|
+| System Monitoring Widget | <a href="https://github.com/morarupaul1988/sysmon_widget">sysmon_widget</a>|
+| pfSense | <a href="https://google.com">work_in_progress</a>|
+| Kali Linux | <a href="https://google.com">work_in_progress</a>|
+| Cyber Range | <a href="https://google.com">work_in_progress</a>|
+| Active Directory | <a href="https://google.com">work_in_progress</a>|
+| Malware Analysis Lab | <a href="https://google.com">work_in_progress</a>|
+| Tsurugi Linux (DFIR) | <a href="https://google.com">work_in_progress</a>|
+| Splunk | <a href="https://google.com">work_in_progress</a>|
 
 ## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
 ### Network
 <div>
@@ -41,16 +42,13 @@ My journey in computer science has led me to develop a passion for cybersecurity
     <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+## Certifications (in progress)
 <div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/CompTIA%20Security%2B-FF0000?style=for-the-badge&logo=CompTIA&logoColor=white" />
 </div>
 
+## Certifications (achieved)
+
 ## Projects
-- Detection Lab
+- [Building a Virtual Security Home Lab]([url](https://blog.davidvarghese.net/posts/building-home-lab-part-1/))
 - SOC Automation Project
